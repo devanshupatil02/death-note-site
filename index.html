@@ -1,0 +1,1456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Devanshu — Frontend Developer Portfolio"
+    >
+
+    <meta
+        name="author"
+        content="Devanshu"
+    >
+
+    <title>Devanshu — Frontend Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- =========================================
+         PAGE LOADER
+    ========================================== -->
+
+    <div class="page-loader" id="pageLoader">
+
+        <div class="loader-content">
+
+            <div class="loader-logo">
+                D<span>.</span>
+            </div>
+
+            <div class="loader-line">
+                <span></span>
+            </div>
+
+            <p>
+                INITIALIZING PORTFOLIO...
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         CURSOR GLOW
+    ========================================== -->
+
+    <div
+        class="cursor-glow"
+        id="cursorGlow"
+    ></div>
+
+
+    <!-- =========================================
+         BACKGROUND
+    ========================================== -->
+
+    <div class="grid-background"></div>
+
+    <div class="background-orb orb-one"></div>
+
+    <div class="background-orb orb-two"></div>
+
+
+    <!-- =========================================
+         SCROLL PROGRESS
+    ========================================== -->
+
+    <div
+        class="scroll-progress"
+        id="scrollProgress"
+    ></div>
+
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <header class="header" id="header">
+
+        <nav class="navbar container">
+
+            <a
+                href="#home"
+                class="logo"
+            >
+                Devanshu<span>.</span>
+            </a>
+
+
+            <button
+                class="menu-button"
+                id="menuButton"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <div
+                class="nav-menu"
+                id="navMenu"
+            >
+
+                <a href="#home">
+                    Home
+                </a>
+
+                <a href="#about">
+                    About
+                </a>
+
+                <a href="#skills">
+                    Skills
+                </a>
+
+                <a href="#projects">
+                    Projects
+                </a>
+
+                <a href="#contact">
+                    Contact
+                </a>
+
+
+                <button
+                    class="theme-button"
+                    id="themeButton"
+                    aria-label="Toggle theme"
+                >
+                    ☾
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN
+    ========================================== -->
+
+    <main>
+
+
+        <!-- =====================================
+             HERO
+        ====================================== -->
+
+        <section
+            class="hero"
+            id="home"
+        >
+
+            <div class="container hero-grid">
+
+
+                <!-- HERO LEFT -->
+
+                <div class="hero-content">
+
+                    <div class="hero-badge">
+
+                        <span class="live-dot"></span>
+
+                        AVAILABLE FOR OPPORTUNITIES
+
+                    </div>
+
+
+                    <p class="hero-intro">
+                        HELLO, I'M
+                    </p>
+
+
+                    <h1>
+
+                        Devanshu<span>.</span>
+
+                    </h1>
+
+
+                    <div class="hero-role">
+
+                        <span>
+                            I build
+                        </span>
+
+                        <strong id="typingText">
+                            digital experiences
+                        </strong>
+
+                    </div>
+
+
+                    <p class="hero-description">
+
+                        Frontend developer focused on
+                        creating responsive interfaces,
+                        interactive experiences and
+                        products that solve real problems.
+
+                    </p>
+
+
+                    <div class="hero-actions">
+
+                        <a
+                            href="#projects"
+                            class="button button-primary"
+                        >
+
+                            View My Work
+
+                            <span>
+                                ↗
+                            </span>
+
+                        </a>
+
+
+                        <a
+                            href="#contact"
+                            class="button button-outline"
+                        >
+
+                            Let's Talk
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-tech">
+
+                        <span>
+                            Currently working with
+                        </span>
+
+                        <div>
+
+                            <b>HTML</b>
+
+                            <i>•</i>
+
+                            <b>CSS</b>
+
+                            <i>•</i>
+
+                            <b>JavaScript</b>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- HERO RIGHT -->
+
+                <div class="terminal-wrapper">
+
+
+                    <div class="terminal">
+
+                        <!-- Terminal header -->
+
+                        <div class="terminal-header">
+
+                            <div class="terminal-buttons">
+
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                            </div>
+
+                            <span class="terminal-title">
+                                devanshu@portfolio:~
+                            </span>
+
+                        </div>
+
+
+                        <!-- Terminal body -->
+
+                        <div class="terminal-body">
+
+                            <div class="terminal-line">
+
+                                <span class="terminal-green">
+                                    $
+                                </span>
+
+                                whoami
+
+                            </div>
+
+
+                            <div class="terminal-output">
+
+                                devanshu
+
+                            </div>
+
+
+                            <div class="terminal-line">
+
+                                <span class="terminal-green">
+                                    $
+                                </span>
+
+                                role
+
+                            </div>
+
+
+                            <div class="terminal-output">
+
+                                Frontend Developer
+
+                            </div>
+
+
+                            <div class="terminal-line">
+
+                                <span class="terminal-green">
+                                    $
+                                </span>
+
+                                skills
+
+                            </div>
+
+
+                            <div class="terminal-output skills-output">
+
+                                <span>
+                                    HTML
+                                </span>
+
+                                <span>
+                                    CSS
+                                </span>
+
+                                <span>
+                                    JavaScript
+                                </span>
+
+                                <span>
+                                    Git
+                                </span>
+
+                            </div>
+
+
+                            <div class="terminal-line">
+
+                                <span class="terminal-green">
+                                    $
+                                </span>
+
+                                status
+
+                            </div>
+
+
+                            <div class="terminal-output status-output">
+
+                                ● Building something useful...
+
+                            </div>
+
+
+                            <div class="terminal-cursor">
+
+                                <span>
+                                    $
+                                </span>
+
+                                <i></i>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Floating cards -->
+
+                    <div class="floating-card floating-card-one">
+
+                        <span>
+                            ⚡
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Clean Code
+                            </strong>
+
+                            <small>
+                                Maintainable
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="floating-card floating-card-two">
+
+                        <span>
+                            ◈
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Responsive
+                            </strong>
+
+                            <small>
+                                Mobile First
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Scroll indicator -->
+
+            <div class="hero-scroll">
+
+                <span>
+                    SCROLL
+                </span>
+
+                <div class="scroll-arrow">
+                    ↓
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             ABOUT
+        ====================================== -->
+
+        <section
+            class="section about-section"
+            id="about"
+        >
+
+            <div class="container">
+
+
+                <div class="section-header">
+
+                    <span class="section-number">
+                        01
+                    </span>
+
+                    <div>
+
+                        <p>
+                            ABOUT ME
+                        </p>
+
+                        <h2>
+                            Building with
+                            <span>
+                                purpose.
+                            </span>
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-grid">
+
+
+                    <div class="about-main">
+
+                        <p class="large-text">
+
+                            I'm a frontend developer who
+                            enjoys transforming ideas into
+                            useful and engaging digital
+                            experiences.
+
+                        </p>
+
+
+                        <p>
+
+                            My approach combines clean code,
+                            thoughtful UI and a focus on the
+                            people actually using the product.
+
+                        </p>
+
+
+                        <p>
+
+                            I'm constantly experimenting,
+                            learning new technologies and
+                            building projects that move me
+                            closer to becoming a better
+                            developer.
+
+                        </p>
+
+
+                        <div class="about-links">
+
+                            <a href="#contact">
+                                Let's work together ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Stats -->
+
+                    <div class="stats-grid">
+
+
+                        <div class="stat-card">
+
+                            <strong
+                                data-target="10"
+                            >
+                                0
+                            </strong>
+
+                            <span>
+                                Projects Built
+                            </span>
+
+                        </div>
+
+
+                        <div class="stat-card">
+
+                            <strong
+                                data-target="5"
+                            >
+                                0
+                            </strong>
+
+                            <span>
+                                Core Technologies
+                            </span>
+
+                        </div>
+
+
+                        <div class="stat-card">
+
+                            <strong
+                                data-target="100"
+                            >
+                                0
+                            </strong>
+
+                            <span>
+                                Curiosity %
+                            </span>
+
+                        </div>
+
+
+                        <div class="stat-card">
+
+                            <strong>
+                                ∞
+                            </strong>
+
+                            <span>
+                                Things To Learn
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             SKILLS
+        ====================================== -->
+
+        <section
+            class="section skills-section"
+            id="skills"
+        >
+
+            <div class="container">
+
+
+                <div class="section-header">
+
+                    <span class="section-number">
+                        02
+                    </span>
+
+                    <div>
+
+                        <p>
+                            TECH STACK
+                        </p>
+
+                        <h2>
+                            Tools I use to
+                            <span>
+                                build.
+                            </span>
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="skills-layout">
+
+
+                    <!-- Skills list -->
+
+                    <div class="skills-list">
+
+
+                        <div class="skill-item">
+
+                            <div class="skill-heading">
+
+                                <span>
+                                    HTML5
+                                </span>
+
+                                <span>
+                                    90%
+                                </span>
+
+                            </div>
+
+                            <div class="skill-track">
+
+                                <span
+                                    style="--width: 90%"
+                                ></span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-item">
+
+                            <div class="skill-heading">
+
+                                <span>
+                                    CSS3
+                                </span>
+
+                                <span>
+                                    85%
+                                </span>
+
+                            </div>
+
+                            <div class="skill-track">
+
+                                <span
+                                    style="--width: 85%"
+                                ></span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-item">
+
+                            <div class="skill-heading">
+
+                                <span>
+                                    JavaScript
+                                </span>
+
+                                <span>
+                                    75%
+                                </span>
+
+                            </div>
+
+                            <div class="skill-track">
+
+                                <span
+                                    style="--width: 75%"
+                                ></span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-item">
+
+                            <div class="skill-heading">
+
+                                <span>
+                                    Git & GitHub
+                                </span>
+
+                                <span>
+                                    80%
+                                </span>
+
+                            </div>
+
+                            <div class="skill-track">
+
+                                <span
+                                    style="--width: 80%"
+                                ></span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Technology cards -->
+
+                    <div class="tech-grid">
+
+
+                        <div class="tech-card">
+
+                            <span>
+                                01
+                            </span>
+
+                            <h3>
+                                Frontend
+                            </h3>
+
+                            <p>
+                                Building responsive
+                                interfaces and interactive
+                                experiences.
+                            </p>
+
+                        </div>
+
+
+                        <div class="tech-card">
+
+                            <span>
+                                02
+                            </span>
+
+                            <h3>
+                                UI / UX
+                            </h3>
+
+                            <p>
+                                Designing interfaces that
+                                feel simple and intuitive.
+                            </p>
+
+                        </div>
+
+
+                        <div class="tech-card">
+
+                            <span>
+                                03
+                            </span>
+
+                            <h3>
+                                Development
+                            </h3>
+
+                            <p>
+                                Turning designs and ideas
+                                into functional products.
+                            </p>
+
+                        </div>
+
+
+                        <div class="tech-card">
+
+                            <span>
+                                04
+                            </span>
+
+                            <h3>
+                                Learning
+                            </h3>
+
+                            <p>
+                                Always exploring better
+                                tools and development
+                                practices.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             PROJECTS
+        ====================================== -->
+
+        <section
+            class="section projects-section"
+            id="projects"
+        >
+
+            <div class="container">
+
+
+                <div class="section-header">
+
+                    <span class="section-number">
+                        03
+                    </span>
+
+                    <div>
+
+                        <p>
+                            SELECTED WORK
+                        </p>
+
+                        <h2>
+                            Things I've
+                            <span>
+                                built.
+                            </span>
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project filters -->
+
+                <div class="project-filters">
+
+                    <button
+                        class="filter-button active"
+                        data-filter="all"
+                    >
+                        All
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="frontend"
+                    >
+                        Frontend
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="webapp"
+                    >
+                        Web Apps
+                    </button>
+
+                    <button
+                        class="filter-button"
+                        data-filter="ui"
+                    >
+                        UI / UX
+                    </button>
+
+                </div>
+
+
+                <!-- Projects -->
+
+                <div class="projects-grid">
+
+
+                    <!-- Project 1 -->
+
+                    <article
+                        class="project-card"
+                        data-category="frontend"
+                        data-project="portfolio"
+                    >
+
+                        <div class="project-image">
+
+                            <img
+                                src="images/project1.jpg"
+                                alt="Developer portfolio"
+                            >
+
+                            <div class="project-overlay">
+
+                                <button
+                                    class="view-project"
+                                    data-project="portfolio"
+                                >
+                                    View Details ↗
+                                </button>
+
+                            </div>
+
+                            <span class="project-number">
+                                01
+                            </span>
+
+                        </div>
+
+
+                        <div class="project-content">
+
+                            <span class="project-category">
+                                FRONTEND
+                            </span>
+
+                            <h3>
+                                Developer Portfolio
+                            </h3>
+
+                            <p>
+
+                                A modern developer portfolio
+                                focused on clean UI, responsive
+                                design and interactive
+                                experiences.
+
+                            </p>
+
+
+                            <div class="project-tags">
+
+                                <span>HTML</span>
+
+                                <span>CSS</span>
+
+                                <span>JavaScript</span>
+
+                            </div>
+
+
+                            <button
+                                class="text-button view-details"
+                                data-project="portfolio"
+                            >
+                                Explore project →
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- Project 2 -->
+
+                    <article
+                        class="project-card"
+                        data-category="webapp"
+                        data-project="taskmanager"
+                    >
+
+                        <div class="project-image">
+
+                            <img
+                                src="images/project2.jpg"
+                                alt="Task manager application"
+                            >
+
+                            <div class="project-overlay">
+
+                                <button
+                                    class="view-project"
+                                    data-project="taskmanager"
+                                >
+                                    View Details ↗
+                                </button>
+
+                            </div>
+
+                            <span class="project-number">
+                                02
+                            </span>
+
+                        </div>
+
+
+                        <div class="project-content">
+
+                            <span class="project-category">
+                                WEB APP
+                            </span>
+
+                            <h3>
+                                Task Manager
+                            </h3>
+
+                            <p>
+
+                                A productivity application
+                                for managing tasks and
+                                organizing daily work.
+
+                            </p>
+
+
+                            <div class="project-tags">
+
+                                <span>JavaScript</span>
+
+                                <span>DOM</span>
+
+                                <span>LocalStorage</span>
+
+                            </div>
+
+
+                            <button
+                                class="text-button view-details"
+                                data-project="taskmanager"
+                            >
+                                Explore project →
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- Project 3 -->
+
+                    <article
+                        class="project-card"
+                        data-category="ui"
+                        data-project="landing"
+                    >
+
+                        <div class="project-image">
+
+                            <img
+                                src="images/project3.jpg"
+                                alt="Product landing page"
+                            >
+
+                            <div class="project-overlay">
+
+                                <button
+                                    class="view-project"
+                                    data-project="landing"
+                                >
+                                    View Details ↗
+                                </button>
+
+                            </div>
+
+                            <span class="project-number">
+                                03
+                            </span>
+
+                        </div>
+
+
+                        <div class="project-content">
+
+                            <span class="project-category">
+                                UI / UX
+                            </span>
+
+                            <h3>
+                                Product Landing Page
+                            </h3>
+
+                            <p>
+
+                                A conversion-focused product
+                                landing page with modern
+                                responsive UI.
+
+                            </p>
+
+
+                            <div class="project-tags">
+
+                                <span>HTML</span>
+
+                                <span>CSS</span>
+
+                                <span>Responsive</span>
+
+                            </div>
+
+
+                            <button
+                                class="text-button view-details"
+                                data-project="landing"
+                            >
+                                Explore project →
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             CONTACT
+        ====================================== -->
+
+        <section
+            class="contact-section"
+            id="contact"
+        >
+
+            <div class="container contact-container">
+
+
+                <span class="section-number">
+                    04
+                </span>
+
+
+                <p class="contact-label">
+                    HAVE AN IDEA?
+                </p>
+
+
+                <h2>
+
+                    Let's build
+                    <span>
+                        something.
+                    </span>
+
+                </h2>
+
+
+                <p class="contact-description">
+
+                    Whether it's a website, web application
+                    or an interesting idea — let's talk about
+                    it.
+
+                </p>
+
+
+                <form
+                    class="contact-form"
+                    id="contactForm"
+                    novalidate
+                >
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="name">
+                                Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Your name"
+                            >
+
+                            <small
+                                id="nameError"
+                            ></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="you@example.com"
+                            >
+
+                            <small
+                                id="emailError"
+                            ></small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            rows="5"
+                            placeholder="Tell me about your project..."
+                        ></textarea>
+
+                        <small
+                            id="messageError"
+                        ></small>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="button button-primary form-submit"
+                    >
+
+                        Send Message
+
+                        <span>
+                            ↗
+                        </span>
+
+                    </button>
+
+
+                    <p
+                        class="form-status"
+                        id="formStatus"
+                    ></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <div>
+
+                <strong>
+                    Devanshu<span>.</span>
+                </strong>
+
+                <p>
+                    Building one project at a time.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#home">
+                    Home
+                </a>
+
+                <a href="#projects">
+                    Projects
+                </a>
+
+                <a href="#contact">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <p class="copyright">
+                © 2026 Devanshu
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================================
+         PROJECT MODAL
+    ========================================== -->
+
+    <div
+        class="modal"
+        id="projectModal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-backdrop"></div>
+
+
+        <div class="modal-content">
+
+
+            <button
+                class="modal-close"
+                id="modalClose"
+                aria-label="Close project details"
+            >
+                ×
+            </button>
+
+
+            <span
+                class="modal-category"
+                id="modalCategory"
+            >
+                FRONTEND
+            </span>
+
+
+            <h2 id="modalTitle">
+                Developer Portfolio
+            </h2>
+
+
+            <p id="modalDescription">
+                Project description.
+            </p>
+
+
+            <div
+                class="modal-tech"
+                id="modalTech"
+            ></div>
+
+
+            <div class="modal-actions">
+
+                <a
+                    href="#"
+                    class="button button-primary"
+                    id="modalLive"
+                >
+                    Live Demo ↗
+                </a>
+
+
+                <a
+                    href="#"
+                    class="button button-outline"
+                    id="modalGithub"
+                >
+                    GitHub ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
